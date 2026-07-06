@@ -1,0 +1,11 @@
+GYM PROGRESS PRO - PWA COMPLETO V9
+
+Mudanças:
+- Planejamento de treinos futuros no calendário mensal
+- Planejar treino, cardio ou descanso para qualquer data
+- Alterar depois para realizado, falha, descanso ou cardio
+- Planejado aparece com borda pontilhada no calendário
+- Dashboard mostra quantos dias planejados existem nos próximos 7 dias
+
+Suba os arquivos soltos:
+index.html, manifest.json, service-worker.js, icon-192.png, icon-512.png
